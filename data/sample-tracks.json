@@ -1,0 +1,21 @@
+[
+  { "title": "Get Lucky", "artist": "Daft Punk", "tags": {"funk": 100, "disco": 90, "dance": 85, "electronic": 70, "feel good": 50, "summer": 30}, "genres": ["disco", "funk", "electronic"], "country": "FR", "year": 1993, "views": 600000000 },
+  { "title": "One More Time", "artist": "Daft Punk", "tags": {"house": 100, "dance": 90, "electronic": 85, "french house": 60, "party": 40}, "genres": ["house", "electronic"], "country": "FR", "year": 1993, "views": 700000000 },
+  { "title": "Blinding Lights", "artist": "The Weeknd", "tags": {"synthpop": 100, "pop": 90, "80s": 70, "dance": 50, "energetic": 30}, "genres": ["synth-pop", "pop"], "country": "CA", "year": 2009, "views": 1500000000 },
+  { "title": "Midnight City", "artist": "M83", "tags": {"synthpop": 100, "electronic": 85, "dreamy": 60, "dream pop": 50, "80s": 40}, "genres": ["synth-pop", "electronic", "dream pop"], "country": "FR", "year": 2001, "views": 150000000 },
+  { "title": "Resonance", "artist": "HOME", "tags": {"synthwave": 100, "chillwave": 80, "electronic": 70, "dreamy": 50, "atmospheric": 40}, "genres": ["synthwave", "chillwave"], "country": "US", "year": 2013, "views": 90000000 },
+  { "title": "Teardrop", "artist": "Massive Attack", "tags": {"trip-hop": 100, "downtempo": 80, "chill": 60, "atmospheric": 60, "dark": 30}, "genres": ["trip hop", "downtempo"], "country": "GB", "year": 1988, "views": 130000000 },
+  { "title": "Windowlicker", "artist": "Aphex Twin", "tags": {"idm": 100, "electronic": 90, "dark": 40, "experimental": 70}, "genres": ["idm", "electronic"], "country": "GB", "year": 1985, "views": 40000000 },
+  { "title": "Plastic Love", "artist": "竹内まりや", "tags": {"city pop": 100, "j-pop": 80, "80s": 70, "chill": 40, "dance": 40, "feel good": 30}, "genres": ["city pop", "pop"], "country": "JP", "year": 1978, "views": 60000000 },
+  { "title": "Stay With Me", "artist": "松原みき", "tags": {"city pop": 100, "j-pop": 80, "80s": 70, "dance": 30, "melancholy": 30}, "genres": ["city pop", "pop"], "country": "JP", "year": 1979, "views": 70000000 },
+  { "title": "Fantasy", "artist": "Cornelius", "tags": {"shibuya-kei": 100, "j-pop": 60, "electronic": 60, "dreamy": 40, "happy": 30}, "genres": ["shibuya-kei", "electronic"], "country": "JP", "year": 1989, "views": 3000000 },
+  { "title": "Idol", "artist": "YOASOBI", "tags": {"j-pop": 100, "pop": 80, "dance": 60, "energetic": 50, "upbeat": 40}, "genres": ["j-pop"], "country": "JP", "year": 2019, "views": 600000000 },
+  { "title": "KICK BACK", "artist": "米津玄師", "tags": {"j-rock": 100, "j-pop": 80, "energetic": 60, "dark": 30, "aggressive": 30}, "genres": ["j-pop", "rock"], "country": "JP", "year": 2009, "views": 500000000 },
+  { "title": "Lofi Dream", "artist": "Nujabes", "tags": {"hip-hop": 100, "jazz hop": 90, "chill": 80, "instrumental": 60, "relax": 50, "mellow": 40}, "genres": ["jazz rap", "hip hop"], "country": "JP", "year": 1996, "views": 80000000 },
+  { "title": "Something About Us", "artist": "Daft Punk", "tags": {"downtempo": 80, "chill": 70, "electronic": 70, "mellow": 50, "dreamy": 30, "romantic": 40}, "genres": ["electronic", "downtempo"], "country": "FR", "year": 1993, "views": 80000000 },
+  { "title": "Nightcall", "artist": "Kavinsky", "tags": {"synthwave": 100, "electronic": 85, "dark": 50, "80s": 60, "atmospheric": 40}, "genres": ["synthwave", "electronic"], "country": "FR", "year": 2006, "views": 250000000 },
+  { "title": "Mad World", "artist": "Gary Jules", "tags": {"melancholy": 100, "sad": 90, "chill": 40, "acoustic": 50, "emotional": 60}, "genres": ["alternative", "acoustic"], "country": "US", "year": 2001, "views": 400000000 },
+  { "title": "Sunday Morning", "artist": "Maroon 5", "tags": {"pop": 100, "mellow": 60, "chill": 50, "feel good": 50, "happy": 40}, "genres": ["pop", "pop rock"], "country": "US", "year": 1994, "views": 300000000 },
+  { "title": "Cherry-coloured Funk", "artist": "Cocteau Twins", "tags": {"dream pop": 100, "shoegaze": 80, "dreamy": 80, "ethereal": 70, "atmospheric": 50}, "genres": ["dream pop", "shoegaze"], "country": "GB", "year": 1979, "views": 8000000 },
+  { "title": "Sleepyhead", "artist": "Passion Pit", "tags": {"indietronica": 100, "electronic": 70, "happy": 60, "dance": 50, "synthpop": 40, "energetic": 40}, "genres": ["indietronica", "synth-pop"], "country": "US", "year": 2007, "views": 40000000 }
+]
